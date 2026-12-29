@@ -1,0 +1,467 @@
+{
+ "kawakami": {
+  "tag": "kawakami-20261230",
+  "title": "川上小学校",
+  "files": [
+   "kawakami.mcworld",
+   "kawakami_rain.mcworld"
+  ]
+ },
+ "yoshino": {
+  "tag": "yoshino-20261230",
+  "title": "吉野小学校",
+  "files": [
+   "yoshino.mcworld",
+   "yoshino_rain.mcworld"
+  ]
+ },
+ "yoshinohigashi": {
+  "tag": "yoshinohigashi-20261230",
+  "title": "吉野東小学校",
+  "files": [
+   "yoshinohigashi.mcworld",
+   "yoshinohigashi_rain.mcworld"
+  ]
+ },
+ "daimyogaoka": {
+  "tag": "daimyogaoka-20261230",
+  "title": "大明丘小学校",
+  "files": [
+   "daimyogaoka.mcworld",
+   "daimyogaoka_rain.mcworld"
+  ]
+ },
+ "sakamoto": {
+  "tag": "sakamoto-20261230",
+  "title": "坂元小学校",
+  "files": [
+   "sakamoto.mcworld",
+   "sakamoto_rain.mcworld"
+  ]
+ },
+ "sakamotodai": {
+  "tag": "sakamotodai-20261230",
+  "title": "坂元台小学校",
+  "files": [
+   "sakamotodai.mcworld",
+   "sakamotodai_rain.mcworld"
+  ]
+ },
+ "shimizu": {
+  "tag": "shimizu-20261230",
+  "title": "清水小学校",
+  "files": [
+   "shimizu.mcworld",
+   "shimizu_rain.mcworld",
+   "shimizu_tsunami.mcworld"
+  ]
+ },
+ "dairyu": {
+  "tag": "dairyu-20261230",
+  "title": "大龍小学校",
+  "files": [
+   "dairyu.mcworld",
+   "dairyu_rain.mcworld",
+   "dairyu_tsunami.mcworld"
+  ]
+ },
+ "meizan": {
+  "tag": "meizan-20261230",
+  "title": "名山小学校",
+  "files": [
+   "meizan.mcworld",
+   "meizan_rain.mcworld",
+   "meizan_tsunami.mcworld"
+  ]
+ },
+ "yamashita": {
+  "tag": "yamashita-20261230",
+  "title": "山下小学校",
+  "files": [
+   "yamashita.mcworld",
+   "yamashita_rain.mcworld",
+   "yamashita_tsunami.mcworld"
+  ]
+ },
+ "matsubara": {
+  "tag": "matsubara-20261230",
+  "title": "松原小学校",
+  "files": [
+   "matsubara.mcworld",
+   "matsubara_rain.mcworld",
+   "matsubara_tsunami.mcworld"
+  ]
+ },
+ "jonan": {
+  "tag": "jonan-20261230",
+  "title": "城南小学校",
+  "files": [
+   "jonan.mcworld",
+   "jonan_rain.mcworld",
+   "jonan_tsunami.mcworld"
+  ]
+ },
+ "somuta": {
+  "tag": "somuta-20261230",
+  "title": "草牟田小学校",
+  "files": [
+   "somuta.mcworld",
+   "somuta_rain.mcworld"
+  ]
+ },
+ "harara": {
+  "tag": "harara-20261230",
+  "title": "原良小学校",
+  "files": [
+   "harara.mcworld",
+   "harara_rain.mcworld"
+  ]
+ },
+ "meiwa": {
+  "tag": "meiwa-20261230",
+  "title": "明和小学校",
+  "files": [
+   "meiwa.mcworld",
+   "meiwa_rain.mcworld"
+  ]
+ },
+ "takeoka": {
+  "tag": "takeoka-20261230",
+  "title": "武岡小学校",
+  "files": [
+   "takeoka.mcworld",
+   "takeoka_rain.mcworld"
+  ]
+ },
+ "takeokadai": {
+  "tag": "takeokadai-20261230",
+  "title": "武岡台小学校",
+  "files": [
+   "takeokadai.mcworld",
+   "takeokadai_rain.mcworld"
+  ]
+ },
+ "nishida": {
+  "tag": "nishida-20261230",
+  "title": "西田小学校",
+  "files": [
+   "nishida.mcworld",
+   "nishida_rain.mcworld"
+  ]
+ },
+ "take": {
+  "tag": "take-20261230",
+  "title": "武小学校",
+  "files": [
+   "take.mcworld",
+   "take_rain.mcworld"
+  ]
+ },
+ "tagami": {
+  "tag": "tagami-20261230",
+  "title": "田上小学校",
+  "files": [
+   "tagami.mcworld",
+   "tagami_rain.mcworld"
+  ]
+ },
+ "seiryo": {
+  "tag": "seiryo-20261230",
+  "title": "西陵小学校",
+  "files": [
+   "seiryo.mcworld",
+   "seiryo_rain.mcworld"
+  ]
+ },
+ "hiroki": {
+  "tag": "hiroki-20261230",
+  "title": "広木小学校",
+  "files": [
+   "hiroki.mcworld",
+   "hiroki_rain.mcworld"
+  ]
+ },
+ "nakasu": {
+  "tag": "nakasu-20261230",
+  "title": "中洲小学校",
+  "files": [
+   "nakasu.mcworld",
+   "nakasu_rain.mcworld",
+   "nakasu_tsunami.mcworld"
+  ]
+ },
+ "arata": {
+  "tag": "arata-20261230",
+  "title": "荒田小学校",
+  "files": [
+   "arata.mcworld",
+   "arata_rain.mcworld",
+   "arata_tsunami.mcworld"
+  ]
+ },
+ "yahata": {
+  "tag": "yahata-20261230",
+  "title": "八幡小学校",
+  "files": [
+   "yahata.mcworld",
+   "yahata_rain.mcworld",
+   "yahata_tsunami.mcworld"
+  ]
+ },
+ "nakagori": {
+  "tag": "nakagori-20261230",
+  "title": "中郡小学校",
+  "files": [
+   "nakagori.mcworld",
+   "nakagori_rain.mcworld"
+  ]
+ },
+ "murasakibaru": {
+  "tag": "murasakibaru-20261230",
+  "title": "紫原小学校",
+  "files": [
+   "murasakibaru.mcworld",
+   "murasakibaru_rain.mcworld",
+   "murasakibaru_tsunami.mcworld"
+  ]
+ },
+ "nishimurasakibaru": {
+  "tag": "nishimurasakibaru-20261230",
+  "title": "西紫原小学校",
+  "files": [
+   "nishimurasakibaru.mcworld",
+   "nishimurasakibaru_rain.mcworld"
+  ]
+ },
+ "kamoike": {
+  "tag": "kamoike-20261230",
+  "title": "鴨池小学校",
+  "files": [
+   "kamoike.mcworld",
+   "kamoike_rain.mcworld",
+   "kamoike_tsunami.mcworld"
+  ]
+ },
+ "minami": {
+  "tag": "minami-20261230",
+  "title": "南小学校",
+  "files": [
+   "minami.mcworld",
+   "minami_rain.mcworld",
+   "minami_tsunami.mcworld"
+  ]
+ },
+ "usuki": {
+  "tag": "usuki-20261230",
+  "title": "宇宿小学校",
+  "files": [
+   "usuki.mcworld",
+   "usuki_rain.mcworld",
+   "usuki_tsunami.mcworld"
+  ]
+ },
+ "koyo": {
+  "tag": "koyo-20261230",
+  "title": "向陽小学校",
+  "files": [
+   "koyo.mcworld",
+   "koyo_rain.mcworld"
+  ]
+ },
+ "ishiki": {
+  "tag": "ishiki-20261230",
+  "title": "伊敷小学校",
+  "files": [
+   "ishiki.mcworld",
+   "ishiki_rain.mcworld"
+  ]
+ },
+ "keno": {
+  "tag": "keno-20261230",
+  "title": "花野小学校",
+  "files": [
+   "keno.mcworld",
+   "keno_rain.mcworld"
+  ]
+ },
+ "nishiishiki": {
+  "tag": "nishiishiki-20261230",
+  "title": "西伊敷小学校",
+  "files": [
+   "nishiishiki.mcworld",
+   "nishiishiki_rain.mcworld"
+  ]
+ },
+ "ishikidai": {
+  "tag": "ishikidai-20261230",
+  "title": "伊敷台小学校",
+  "files": [
+   "ishikidai.mcworld",
+   "ishikidai_rain.mcworld"
+  ]
+ },
+ "tamae": {
+  "tag": "tamae-20261230",
+  "title": "玉江小学校",
+  "files": [
+   "tamae.mcworld",
+   "tamae_rain.mcworld"
+  ]
+ },
+ "koyamada": {
+  "tag": "koyamada-20261230",
+  "title": "小山田小学校",
+  "files": [
+   "koyamada.mcworld",
+   "koyamada_rain.mcworld"
+  ]
+ },
+ "inusako": {
+  "tag": "inusako-20261230",
+  "title": "犬迫小学校",
+  "files": [
+   "inusako.mcworld",
+   "inusako_rain.mcworld"
+  ]
+ },
+ "minayoshi": {
+  "tag": "minayoshi-20261230",
+  "title": "皆与志小学校",
+  "files": [
+   "minayoshi.mcworld",
+   "minayoshi_rain.mcworld"
+  ]
+ },
+ "taniyama": {
+  "tag": "taniyama-20261230",
+  "title": "谷山小学校",
+  "files": [
+   "taniyama.mcworld",
+   "taniyama_rain.mcworld",
+   "taniyama_tsunami.mcworld"
+  ]
+ },
+ "nishitaniyama": {
+  "tag": "nishitaniyama-20261230",
+  "title": "西谷山小学校",
+  "files": [
+   "nishitaniyama.mcworld",
+   "nishitaniyama_rain.mcworld"
+  ]
+ },
+ "higashitaniyama": {
+  "tag": "higashitaniyama-20261230",
+  "title": "東谷山小学校",
+  "files": [
+   "higashitaniyama.mcworld",
+   "higashitaniyama_rain.mcworld"
+  ]
+ },
+ "seiwa": {
+  "tag": "seiwa-20261230",
+  "title": "清和小学校",
+  "files": [
+   "seiwa.mcworld",
+   "seiwa_rain.mcworld"
+  ]
+ },
+ "wada": {
+  "tag": "wada-20261230",
+  "title": "和田小学校",
+  "files": [
+   "wada.mcworld",
+   "wada_rain.mcworld",
+   "wada_tsunami.mcworld"
+  ]
+ },
+ "kinkodai": {
+  "tag": "kinkodai-20261230",
+  "title": "錦江台小学校",
+  "files": [
+   "kinkodai.mcworld",
+   "kinkodai_rain.mcworld"
+  ]
+ },
+ "fukuhira": {
+  "tag": "fukuhira-20261230",
+  "title": "福平小学校",
+  "files": [
+   "fukuhira.mcworld",
+   "fukuhira_rain.mcworld",
+   "fukuhira_tsunami.mcworld"
+  ]
+ },
+ "hirakawa": {
+  "tag": "hirakawa-20261230",
+  "title": "平川小学校",
+  "files": [
+   "hirakawa.mcworld",
+   "hirakawa_rain.mcworld",
+   "hirakawa_tsunami.mcworld"
+  ]
+ },
+ "suzuyama": {
+  "tag": "suzuyama-20261230",
+  "title": "錫山小学校",
+  "files": [
+   "suzuyama.mcworld",
+   "suzuyama_rain.mcworld"
+  ]
+ },
+ "chuzan": {
+  "tag": "chuzan-20261230",
+  "title": "中山小学校",
+  "files": [
+   "chuzan.mcworld",
+   "chuzan_rain.mcworld"
+  ]
+ },
+ "sakuragaokanishi": {
+  "tag": "sakuragaokanishi-20261230",
+  "title": "桜丘西小学校",
+  "files": [
+   "sakuragaokanishi.mcworld",
+   "sakuragaokanishi_rain.mcworld"
+  ]
+ },
+ "sakuragaokahigashi": {
+  "tag": "sakuragaokahigashi-20261230",
+  "title": "桜丘東小学校",
+  "files": [
+   "sakuragaokahigashi.mcworld",
+   "sakuragaokahigashi_rain.mcworld"
+  ]
+ },
+ "hoshigaminenishi": {
+  "tag": "hoshigaminenishi-20261230",
+  "title": "星峯西小学校",
+  "files": [
+   "hoshigaminenishi.mcworld",
+   "hoshigaminenishi_rain.mcworld"
+  ]
+ },
+ "hoshigaminehigashi": {
+  "tag": "hoshigaminehigashi-20261230",
+  "title": "星峯東小学校",
+  "files": [
+   "hoshigaminehigashi.mcworld",
+   "hoshigaminehigashi_rain.mcworld"
+  ]
+ },
+ "miyakawa": {
+  "tag": "miyakawa-20261230",
+  "title": "宮川小学校",
+  "files": [
+   "miyakawa.mcworld",
+   "miyakawa_rain.mcworld"
+  ]
+ },
+ "kotokuji": {
+  "tag": "kotokuji-20261230",
+  "title": "皇徳寺小学校",
+  "files": [
+   "kotokuji.mcworld",
+   "kotokuji_rain.mcworld"
+  ]
+ }
+}
