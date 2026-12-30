@@ -463,5 +463,117 @@
    "kotokuji.mcworld",
    "kotokuji_rain.mcworld"
   ]
+ },
+ "okuchi": {
+  "tag": "okuchi-20261230",
+  "title": "大口小学校",
+  "files": [
+   "okuchi.mcworld",
+   "okuchi_rain.mcworld"
+  ]
+ },
+ "okuchihigashi": {
+  "tag": "okuchihigashi-20261230",
+  "title": "大口東小学校",
+  "files": [
+   "okuchihigashi.mcworld",
+   "okuchihigashi_rain.mcworld"
+  ]
+ },
+ "ushio": {
+  "tag": "ushio-20261230",
+  "title": "牛尾小学校",
+  "files": [
+   "ushio.mcworld",
+   "ushio_rain.mcworld"
+  ]
+ },
+ "yamano": {
+  "tag": "yamano-20261230",
+  "title": "山野小学校",
+  "files": [
+   "yamano.mcworld",
+   "yamano_rain.mcworld"
+  ]
+ },
+ "hiraizumi": {
+  "tag": "hiraizumi-20261230",
+  "title": "平出水小学校",
+  "files": [
+   "hiraizumi.mcworld",
+   "hiraizumi_rain.mcworld"
+  ]
+ },
+ "hatsuki": {
+  "tag": "hatsuki-20261230",
+  "title": "羽月小学校",
+  "files": [
+   "hatsuki.mcworld",
+   "hatsuki_rain.mcworld"
+  ]
+ },
+ "hatsukinishi": {
+  "tag": "hatsukinishi-20261230",
+  "title": "羽月西小学校",
+  "files": [
+   "hatsukinishi.mcworld",
+   "hatsukinishi_rain.mcworld"
+  ]
+ },
+ "sogi": {
+  "tag": "sogi-20261230",
+  "title": "曽木小学校",
+  "files": [
+   "sogi.mcworld",
+   "sogi_rain.mcworld"
+  ]
+ },
+ "harimochi": {
+  "tag": "harimochi-20261230",
+  "title": "針持小学校",
+  "files": [
+   "harimochi.mcworld",
+   "harimochi_rain.mcworld"
+  ]
+ },
+ "honjo": {
+  "tag": "honjo-20261230",
+  "title": "本城小学校",
+  "files": [
+   "honjo.mcworld",
+   "honjo_rain.mcworld"
+  ]
+ },
+ "nanei": {
+  "tag": "nanei-20261230",
+  "title": "南永小学校",
+  "files": [
+   "nanei.mcworld",
+   "nanei_rain.mcworld"
+  ]
+ },
+ "hishikari": {
+  "tag": "hishikari-20261230",
+  "title": "菱刈小学校",
+  "files": [
+   "hishikari.mcworld",
+   "hishikari_rain.mcworld"
+  ]
+ },
+ "tanaka": {
+  "tag": "tanaka-20261230",
+  "title": "田中小学校",
+  "files": [
+   "tanaka.mcworld",
+   "tanaka_rain.mcworld"
+  ]
+ },
+ "yunoo": {
+  "tag": "yunoo-20261230",
+  "title": "湯之尾小学校",
+  "files": [
+   "yunoo.mcworld",
+   "yunoo_rain.mcworld"
+  ]
  }
 }
