@@ -575,5 +575,163 @@
    "yunoo.mcworld",
    "yunoo_rain.mcworld"
   ]
+ },
+ "yoshida": {
+  "tag": "yoshida-20261230",
+  "title": "吉田小学校（鹿児島市）",
+  "files": [
+   "yoshida.mcworld",
+   "yoshida_rain.mcworld"
+  ]
+ },
+ "honmyo": {
+  "tag": "honmyo-20261230",
+  "title": "本名小学校（鹿児島市）",
+  "files": [
+   "honmyo.mcworld",
+   "honmyo_rain.mcworld"
+  ]
+ },
+ "honjo_kagoshima": {
+  "tag": "honjo_kagoshima-20261230",
+  "title": "本城小学校（鹿児島市）",
+  "files": [
+   "honjo_kagoshima.mcworld",
+   "honjo_kagoshima_rain.mcworld"
+  ]
+ },
+ "miya": {
+  "tag": "miya-20261230",
+  "title": "宮小学校（鹿児島市）",
+  "files": [
+   "miya.mcworld",
+   "miya_rain.mcworld"
+  ]
+ },
+ "mureigaoka": {
+  "tag": "mureigaoka-20261230",
+  "title": "牟礼岡小学校（鹿児島市）",
+  "files": [
+   "mureigaoka.mcworld",
+   "mureigaoka_rain.mcworld"
+  ]
+ },
+ "koriyama": {
+  "tag": "koriyama-20261230",
+  "title": "郡山小学校（鹿児島市）",
+  "files": [
+   "koriyama.mcworld",
+   "koriyama_rain.mcworld"
+  ]
+ },
+ "minamikata": {
+  "tag": "minamikata-20261230",
+  "title": "南方小学校（鹿児島市）",
+  "files": [
+   "minamikata.mcworld",
+   "minamikata_rain.mcworld"
+  ]
+ },
+ "hanao": {
+  "tag": "hanao-20261230",
+  "title": "花尾小学校（鹿児島市）",
+  "files": [
+   "hanao.mcworld",
+   "hanao_rain.mcworld"
+  ]
+ },
+ "matsumoto": {
+  "tag": "matsumoto-20261230",
+  "title": "松元小学校（鹿児島市）",
+  "files": [
+   "matsumoto.mcworld",
+   "matsumoto_rain.mcworld"
+  ]
+ },
+ "haruyama": {
+  "tag": "haruyama-20261230",
+  "title": "春山小学校（鹿児島市）",
+  "files": [
+   "haruyama.mcworld",
+   "haruyama_rain.mcworld"
+  ]
+ },
+ "ishidani": {
+  "tag": "ishidani-20261230",
+  "title": "石谷小学校（鹿児島市）",
+  "files": [
+   "ishidani.mcworld",
+   "ishidani_rain.mcworld"
+  ]
+ },
+ "tosho": {
+  "tag": "tosho-20261230",
+  "title": "東昌小学校（鹿児島市）",
+  "files": [
+   "tosho.mcworld",
+   "tosho_rain.mcworld"
+  ]
+ },
+ "sesekushi": {
+  "tag": "sesekushi-20261230",
+  "title": "瀬々串小学校（鹿児島市）",
+  "files": [
+   "sesekushi.mcworld",
+   "sesekushi_rain.mcworld",
+   "sesekushi_tsunami.mcworld"
+  ]
+ },
+ "nakamyo": {
+  "tag": "nakamyo-20261230",
+  "title": "中名小学校（鹿児島市）",
+  "files": [
+   "nakamyo.mcworld",
+   "nakamyo_rain.mcworld",
+   "nakamyo_tsunami.mcworld"
+  ]
+ },
+ "kiire": {
+  "tag": "kiire-20261230",
+  "title": "喜入小学校（鹿児島市）",
+  "files": [
+   "kiire.mcworld",
+   "kiire_rain.mcworld",
+   "kiire_tsunami.mcworld"
+  ]
+ },
+ "maenohama": {
+  "tag": "maenohama-20261230",
+  "title": "前之浜小学校（鹿児島市）",
+  "files": [
+   "maenohama.mcworld",
+   "maenohama_rain.mcworld",
+   "maenohama_tsunami.mcworld"
+  ]
+ },
+ "hitokura": {
+  "tag": "hitokura-20261230",
+  "title": "一倉小学校（鹿児島市）",
+  "files": [
+   "hitokura.mcworld",
+   "hitokura_rain.mcworld"
+  ]
+ },
+ "nukumi": {
+  "tag": "nukumi-20261230",
+  "title": "生見小学校（鹿児島市）",
+  "files": [
+   "nukumi.mcworld",
+   "nukumi_rain.mcworld",
+   "nukumi_tsunami.mcworld"
+  ]
+ },
+ "sakurajima": {
+  "tag": "sakurajima-20261230",
+  "title": "桜島学校（鹿児島市）",
+  "files": [
+   "sakurajima.mcworld",
+   "sakurajima_rain.mcworld",
+   "sakurajima_tsunami.mcworld"
+  ]
  }
 }

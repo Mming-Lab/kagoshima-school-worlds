@@ -9,6 +9,7 @@
 - 土砂災害の区域: 「国土数値情報（土砂災害警戒区域データ）2025年度」（国土交通省 https://nlftp.mlit.go.jp/ksj/ ）を加工して作成（CC BY 4.0）
 - 津波の浸水: 「国土数値情報（津波浸水想定データ）2020年度」（国土交通省 https://nlftp.mlit.go.jp/ksj/ ）を加工して作成
 - 植生: 「現存植生図2024_九州沖縄ブロック」GISデータ（環境省生物多様性センター、環境ジオポータル https://geoportal.env.go.jp/ ）を使用し、mming が作成・加工（CC BY 4.0）
+- 藻場（桜島学校だけ）: 「藻場調査第５回（1993-1999）」データ（環境省生物多様性センター、環境ジオポータル https://geoportal.env.go.jp/ ）を使用し、mming が作成・加工（CC BY 4.0）
 - 木のある場所: High Resolution Canopy Height Maps v2（CHMv2。Meta・World Resources Institute、2026年、元の衛星画像 © Vantor、https://registry.opendata.aws/dataforgood-fb-forestsv2/ ）を使用し、mming が作成・加工（CC BY 4.0）
 - 岩石（地表の皮）: 産総研地質調査総合センター, 20万分の1日本シームレス地質図V2（地質図更新日: 2026年5月10日）, https://gbank.gsj.jp/seamless/ を加工して作成
 
