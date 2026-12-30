@@ -1,6 +1,6 @@
-# 伊佐市の小学校のまわりを実物大でつくるワールド
+# 伊佐市の小学校
 
-作り方、種類、中身の区別、出典、ライセンスは [README](README.md) と同じです。ここには伊佐市だけのことを書きます。学校や伊佐市が作ったものではありません。
+ワールドの種類と注意は [README](README.md) にあります。
 
 - 伊佐市の小学校14校です（[鹿児島県の一覧](https://www.pref.kagoshima.jp/bb04/kyoiku/jimusho/aira_isa/soshiki/gakkou.html)、2026年5月時点）。
 - 学校を中心にした約2.5km四方なので、校区の全部は入りません。入る割合は表のとおりです。
@@ -13,7 +13,7 @@
 
 数字は、範囲の約640haのうちの広さです。
 
-| 小学校 | 災害なし | 大雨 | 大雨でつかる陸[ha] | 土砂災害の区域[ha] | 校区の入る割合 | 標高0mのy | 地図 |
+| 小学校 | 災害なし | 大雨 | 大雨で浸水する陸[ha] | 土砂災害の区域[ha] | 校区の入る割合 | 標高0mのy | 地図 |
 |---|---|---|---|---|---|---|---|
 | 大口小（おおくち） | [ダウンロード](https://github.com/Mming-Lab/kagoshima-school-worlds/releases/download/okuchi-20261230/okuchi.mcworld) | [ダウンロード](https://github.com/Mming-Lab/kagoshima-school-worlds/releases/download/okuchi-20261230/okuchi_rain.mcworld) | 149 | 41 | 58% | 50 | [地図](maps/isa_okuchi.jpg) |
 | 大口東小（おおくちひがし） | [ダウンロード](https://github.com/Mming-Lab/kagoshima-school-worlds/releases/download/okuchihigashi-20261230/okuchihigashi.mcworld) | [ダウンロード](https://github.com/Mming-Lab/kagoshima-school-worlds/releases/download/okuchihigashi-20261230/okuchihigashi_rain.mcworld) | 51 | 5 | 13% | -72 | [地図](maps/isa_okuchihigashi.jpg) |
