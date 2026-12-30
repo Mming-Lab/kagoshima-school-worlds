@@ -22,7 +22,7 @@
 
 ## 出典とライセンス
 
-- [CREDITS.md](CREDITS.md) … データの出典と、ワールドの中身（データ・推定・遊びの区別）
+- [CREDITS.md](CREDITS.md) … データの出典と、ワールドの中身
 - [CC BY-NC 4.0](LICENSE.md)（非営利なら改変・再配布可。「ワールド制作: mming」と出典の表記が必要）。動画・配信・記事は収益化を含めて許可しています（[CONTENT-POLICY.ja.md](CONTENT-POLICY.ja.md)）。
 
 連絡は [Issues](https://github.com/Mming-Lab/kagoshima-school-worlds/issues) へ。ほかの場所のワールドは [real-terrain-japan-worlds](https://github.com/Mming-Lab/real-terrain-japan-worlds) にあります。
