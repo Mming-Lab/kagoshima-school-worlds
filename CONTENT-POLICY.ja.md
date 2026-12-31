@@ -15,7 +15,7 @@
 
 ```
 ワールド制作: mming（https://github.com/Mming-Lab/kagoshima-school-worlds ）
-地形・植生・災害の想定などのデータ: 国土地理院、内閣府 南海トラフの巨大地震モデル検討会、環境省生物多様性センター、産総研地質調査総合センター、国土数値情報（国土交通省）、Meta・World Resources Institute
+地形・植生・災害の想定などのデータ: 国土地理院、内閣府 南海トラフの巨大地震モデル検討会、環境省生物多様性センター、産総研地質調査総合センター、国土数値情報（国土交通省）、鹿児島県、鹿児島市、Meta・World Resources Institute
 ```
 
 くわしい出典は [CREDITS.md](CREDITS.md) にあります。
